@@ -1,0 +1,62 @@
+body {
+    font-family: system-ui, sans-serif;
+    max-width: 600px;
+    margin: 40px auto;
+    color: #222;
+}
+
+.error {
+    color: #b00020;
+}
+
+form {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+form input[type="text"] {
+    flex: 1;
+    padding: 8px;
+}
+
+.filters {
+    margin-bottom: 16px;
+}
+
+.filters a {
+    margin-right: 12px;
+}
+
+.task-list {
+    list-style: none;
+    padding: 0;
+}
+
+.task-list li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.task-list li.done span {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.task-list li small {
+    margin-left: auto;
+    color: #999;
+    font-size: 12px;
+}
+
+.task-list li.empty {
+    color: #999;
+    font-style: italic;
+}
+
+.delete {
+    color: #b00020;
+}
